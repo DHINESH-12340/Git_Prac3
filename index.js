@@ -1,20 +1,20 @@
-let tasks = [];
+let t = [];
 
 function addTask(task) {
-    tasks.push(task);
+    t.push(task);
     console.log("Task added:", task);
 }
 
 function viewTasks() {
     console.log("My To-Do List:");
 
-    tasks.forEach((task, index) => {
+    t.forEach((task, index) => {
         console.log(index + 1 + ". " + task);
     });
 }
 
 function deleteTask(index) {
-    tasks.splice(index - 1, 1);
+    t.splice(index - 1, 1);
     console.log("Task deleted!");
 }
 
